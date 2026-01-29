@@ -1,0 +1,129 @@
+body { 
+  background-image: url('خلفية اتصل بنا.jpg');
+  margin: 0; 
+  padding: 0; 
+  min-height: 100vh; /*جعل ارتفاع الصفحة يملأ الشاشة */
+  background-size: cover; /*لتغطي الصورة كل الصفحة*/
+  background-position: center; /* توسيط الخلفية */
+}
+
+/*تنسيق الصندوق الذي يحتوي النموذج */
+.contact-box {
+  position: absolute; 
+  top: 50%; /*ب نص الصفحة من الأعلى */
+  left: 50%; /*منتصف الصفحة من اليسار*/
+  transform: translate(-50%, -50%); /*توسيط الصندوق ب الكامل*/
+  width: 350px; /* عرض الصندوق */
+  padding: 40px; /*مسافة داخلية*/
+  border-radius: 10px; /*زواياه دائريه*/
+  background: rgba(255, 255, 255, 0.9); /*خلفيته الشفافه*/
+  transition: 0.5s ease; /* تأثير ناعم عند التحريك */
+}
+
+/*تأثير ظل عند تمرير الماوس*/
+.contact-box:hover {
+  box-shadow: 3px 3px 50px #63DBFF; /*إضافة ظل*/
+}
+
+/*اتصل بنا*/
+.contact-box h2 {
+  font-size: 40px; /*حجم الخط*/
+  text-align: center; /*توسيط النص*/
+  color: #000; 
+  margin-bottom: 20px; /*مسافة أسفل العنوان*/
+}
+
+/*تنسيق الحقول (اسم، بريد، رسالة)*/
+.input-field {
+  margin: 15px 0; /*مسافة بين الحقول*/
+}
+
+/*تنسيق الحقول الداخلية*/
+.input-field input,
+.input-field textarea {
+  width: 100%; 
+  padding: 10px; 
+  font-size: 16px; 
+  border: none; /*بدون حدود خارجية*/
+  border-bottom: 2px solid #b3b3b3; /*خط سفلي*/
+  outline: none; /*إلغاء الإطار الأزرق عند التركيز*/
+  border-radius: 5px 5px 0 0; /*حواف علوية ناعمة*/
+  resize: none;
+  box-sizing: border-box; 
+  transition: 0.5s ease; /*تأثير ناعم عند التفاعل*/
+}
+
+/*عند التركيز على الحقل (تفاعل المستخدم)*/
+.input-field input:focus,
+.input-field textarea:focus {
+  border-bottom: 4px solid #63DBFF; /*تغير لون الخط السفلي عند التركيز*/
+  border-radius: 10px; 
+}
+
+/*زر الإرسال*/
+.submit-btn {
+  width: 100%; 
+  padding: 10px;
+  border-radius: 15px; 
+  font-weight: bold; 
+  border: 2px solid #63DBFF; /*الاطار*/
+  color: #000;
+  cursor: pointer; 
+  transition: 0.5s ease;
+}
+
+/*عند المرور على الزر*/
+.submit-btn:hover {
+  background: #63DBFF; /*خلفية*/
+  color: #fff; /*النص*/
+}
+
+/*حاوية كل منصة (صورة + اسم الحساب)*/
+.social-item {
+  display: inline-block; /* لعرضهم جنب بعض */
+  text-align: center; /* توسيط الصورة والنص */
+  margin: 0 10px; /* مسافة بين العناصر */
+}
+
+/*حجم الأيقونات*/
+.social-icon {
+  width: 30px; /* العرض */
+  height: 30px; /* الطول */
+}
+/* تنسيقات شريط الايقونات العلوي */
+#navbar {
+  top: 0;
+  width: 100%;
+  background: transparent;
+  z-index: 10;
+  padding: 15px 0;
+  position: fixed; /* لجعل الشريط ثابت بأعلى الصفحة */
+}
+
+/* تنسيقات الايقونات داخل شريط التنقل */
+#navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* تنسيقات الايقونات نفسها */
+#navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 24px;
+  transition: 0.3s;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+/* عند التمرير */
+#navbar ul li a:hover {
+  color: #ddd;
+  background-color: rgba(255,255,255,0.15);
+}
+

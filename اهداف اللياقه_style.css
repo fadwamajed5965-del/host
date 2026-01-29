@@ -1,0 +1,95 @@
+/* تنسيقات شريط الايقونات العلوي */
+#navbar {
+  top: 0;
+  width: 100%;
+  background: transparent;
+  z-index: 10;
+  padding: 15px 0;
+}
+
+/* تنسيقات قائمة التنقل */
+#navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* تنسيقات الروابط */
+#navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 24px;
+  transition: 0.3s;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+#navbar ul li a:hover {
+  color: #ddd;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* الخلفية والنص */
+body {
+  background-image: url('خلفية اهداف اللياقه.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* العنوان الرئيسي */
+header h1 {
+  text-align: center;
+  color: white;
+  margin: 40px 0;
+  font-size: 36px;
+}
+
+/* الأقسام */
+.goal-section {
+  background-color: rgba(203, 203, 203, 0.85);
+  padding: 20px;
+  margin: 30px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 1000px;
+}
+
+.goal-section h2 {
+  color: #e67e22;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.goal-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.goal-image {
+  width: 200px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.goal-text {
+  flex: 1;
+}
+
+.goal-section ul {
+  padding-right: 20px;
+  margin-top: 10px;
+}
+
+.goal-section li {
+  margin-bottom: 10px;
+}

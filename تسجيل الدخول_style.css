@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; /*لتغطية كامل الشاشة*/
+}
+.wave {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* مهم عشان يخلي الصورة بالخلف */
+}
+
+/* تنسيق للصندوق الخاص بتسجيل الدخول */
+.login {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+    height: 450px;
+    border: 5px solid #b3b3b3;
+    border-radius: 10px;
+    transition: 0.5s ease;
+    padding: 40px;
+    background-color: rgba(222, 222, 222, 0.8); /* أبيض شفاف */
+    z-index: 1; /* يخلي الصندوق فوق الخلفية */
+}
+
+/* تأثير التمرير على النموذج */
+.login:hover {
+    box-shadow: 3px 3px 50px #63DBFF;
+}
+
+/* تنسيق للـ صورة (الأفاتار) */
+.avatar {
+    height: 100px;        /* تقليل الارتفاع */
+    width: 100px;         /* تقليل العرض لتكون صورة مربعة */
+    display: block;       /* ضروري لتوسيط الصورة */
+    margin: 0 auto;       /* لتوسيط الصورة أفقياً */
+}
+h2 {
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 0;
+    color: #000000;
+}
+.input-text{
+    position: relative;
+    margin: 20px 0;
+
+}
+.input-text input{
+    width:100%
+    padding:10px 0;
+    box-sizing:border-box;
+    font-size:16px;
+    border: none;
+    padding-left: 30px;
+    border-bottom: 2px solid #b3b3b3;
+    transition: 0.5s ease;
+    outline: none;
+}
+
+
+.input-text input:focus {
+    border-bottom: 5px solid #63DBFF;
+    border-radius: 10px;
+}
+
+.btn{
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 15px;
+    padding: 5px;
+    background: none;
+    cursor: pointer;
+    transition: :0.5s ease;
+}
+
+.btn:hover{
+    background: #63DBFF;
+    color: #FFF;
+}
+.remember{
+    margin-top: 45px;
+    color: #b3b3b3;
+}
+a{
+    float:right;
+}
+/* تنسيقات شريط الايقونات العلوي */
+#navbar {
+  top: 0;
+  width: 100%;
+  background: transparent;
+  z-index: 10;
+  padding: 15px 0;
+  position: absolute; /* عشان يظل ثابت فوق الفيديو */
+}
+
+/* تنسيقات الايقونات داخل شريط التنقل */
+#navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* تنسيقات الايقونات نفسها */
+#navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 24px;
+  transition: 0.3s;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+#navbar ul li a:hover {
+  color: #ddd;
+  background-color: rgba(255,255,255,0.15);
+}
+
+
+
+
+
+
+
+
+
+

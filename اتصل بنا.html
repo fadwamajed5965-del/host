@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<head>
+  <title>اتصل بنا</title> <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+  <link rel="stylesheet" href="اتصل بنا_style.css"> <!-- ربط ملف CSS الموجود في نفس المجلد -->
+</head>
+<body dir="rtl">
+  <button onclick="body.style.zoom='200%'">zoom200%</button>
+      <button onclick="body.style.zoom='150%'">zoom150%</button>
+      <button onclick="body.style.zoom='100%'">zoom100%</button>
+   <div id="navbar">
+    <nav>
+      <ul>
+        <li><a href="موقع الويب للصفحه الرئيسيه.html" target="_blank">الصفحة الرئيسية</a></li>
+        <li><a href="صفحة برامج التمارين.html" target="_blank">برامج التمارين</a></li>
+        <li><a href="نصائح عامه.html" target="_blank">نصائح عامه</a></li>
+        <li><a href="النصائح الغذائيه.html" target="_blank">النصائح الغذائيه</a></li>
+        <li><a href="اهداف اللياقه.html" target="_blank">اهداف اللياقة </a></li>
+        <li><a href="اتصل بنا.html" target="_blank">اتصل بنا </a></li>
+        <li><a href="تسجيل الدخول.html" target="_blank">تسجيل الدخول </a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!--صندوق اتصل بنا-->
+  <div class="contact-box">
+    <h2>اتصل بنا</h2> <!--العنوان الذي سوف يظهر بالاعلى-->
+
+    <!--اسم المستخدم-->
+    <div class="input-field">
+      <input type="text" placeholder="الاسم الكامل"> <!--لوضع النص داخل المستطيل-->
+    </div>
+
+    <!--البريد الإلكتروني-->
+    <div class="input-field">
+      <input type="email" placeholder="البريد الإلكتروني" >
+    </div>
+
+    <!--حقل نص الرسالة-->
+    <div class="input-field">
+      <textarea placeholder="اكتب رسالتك هنا" name="message" rows="4" required></textarea> <!--textarea: مربع نص كبير-->
+    </div>
+
+    <!--زر الإرسال-->
+    <input class="submit-btn" type="submit" value="إرسال"> <!--عند الضغط يتم إرسال النموذج-->
+  </form>
+
+  <!--روابط التواصل الاجتماعي-->
+  <div class="social-links">
+    <p>تابعنا على:</p> <!--نص تعريفي فوق الأيقونات-->
+
+    <!-- الانستقرام -->
+    <div class="social-item">
+      <img src="ايقونة الانستا.jpeg" alt="Instagram" class="social-icon">
+      <a href="">@fadi</a>
+    </div>
+
+    <!-- سناب شات -->
+    <div class="social-item">
+      <img src="ايقونة السنابشات.webp" alt="Snapchat" class="social-icon">
+      <a href="">@fadi</a>
+    </div>
+
+    <!-- تويتر -->
+    <div class="social-item">
+      <img src="ايقونة التويتر.jpeg" alt="Twitter" class="social-icon">
+      <a href="">@fadi</a>
+    </div>
+  </div>
+
+</body>
+</html>

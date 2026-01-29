@@ -1,0 +1,82 @@
+body {
+
+  background-image: url('خلفية\ برامج\ التمرين.jpg'); /* صورة الخلفية */
+  background-size: cover; /* تغطية كاملة */
+  background-attachment: fixed; /* تبقى ثابتة عند المشي ب الصفحه */
+  margin: 0;
+  padding: 0;
+  color: #fff; /* لون النص */
+}
+
+/*عنوان الصفحة*/
+header h1 {
+  text-align: center; /* وضعه ب الوسط */
+  padding: 30px 0; /* مسافة فوق وتحت */
+  font-size: 36px;
+  color: #f8f8f8; /* لون العنوان */
+  background-color: rgba(0, 0, 0, 0.6); /* شفافية للخلفية */
+}
+
+/*التمارين*/
+.exercise-section {
+  background-color: rgba(0, 0, 0, 0.6); /* خلفية شفافة */
+  margin: 30px auto; /* مسافة من الاعلى والاسفل */
+  padding: 20px; /* مسافة داخلية */
+  border-radius: 15px; /* زوايا دائرية */
+  width: 80%; /* العرض */
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2); /* ظل خفيف */
+}
+
+/*العناوين الفرعية*/
+.exercise-section h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #ffd700; /* لون ذهبي ل اسم التمرين */
+}
+
+/*الفقرات*/
+.exercise-section p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/*الفيديو*/
+video {
+  border-radius: 10px; /* زوايا الفيديو */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4); /* ظل للفيديو */
+}
+
+/* تنسيقات شريط الايقونات العلوي */
+#navbar {
+  top: 0;
+  width: 100%;
+  background: transparent;     /* خلفية الشريط شفافة */
+  z-index: 10;                 /* فوق الفيديو والعناصر الأخرى */
+  padding: 15px 0;
+}
+
+/* تنسيقات الايقونات داخل شريط التنقل */
+#navbar ul {
+  list-style: none;            /* ازالة النقاط  */
+  margin: 0;
+  padding: 20px;
+  display: flex;               /* عرض الايقونات ب جانب بعض */
+  justify-content: center;     /* توسيط الروابط في المنتصف */
+  gap: 80px;                  /* مسافة بين كل ايقونه وايقونه */
+}
+
+/* تنسيقات الايقونات نفسها */
+#navbar ul li a {
+  text-decoration: none;       /* إزالة خط التسطير من الايقونات */
+  color: #ffffff;                 /* لون النص أبيض */
+  font-weight: bold;           /* خط عريض */
+  font-size: 24px;             /* حجم النص كبير */
+  transition: 0.3s;            /* تأثير ناعم عند التغيير */
+  padding: 10px 14px;
+  border-radius: 6px;          /* اطار ناعمة للأزرار */
+}
+/* عند التمرير ب الماوس ع الايقونه */
+#navbar ul li a:hover {
+  color: #ddd;                         /* تغير اللون عند المرور */
+  background-color: rgba(255,255,255,0.15); /* خلفية شفافة خفيفة */
+}
